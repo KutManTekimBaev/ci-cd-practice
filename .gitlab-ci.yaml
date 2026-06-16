@@ -1,0 +1,13 @@
+stages:
+  -build
+  -test
+build-job:
+  -stage: build
+  scripts:
+    -echo "Собираю проект ..."
+    -echo "Стиль ок"
+test-job:
+  stage: test
+  script:
+    -echo "Запускаю тест..."
+    -echo "Тесты прошли успешно"
